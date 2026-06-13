@@ -87,4 +87,4 @@ python predict.py --model ./mnist_cnn.pth --image path/to/digit.png
 
 ## 🏢 Credits
 
-**Prodigy Infotech** – Task-03 Internship Project
+**CODEC TECHNOLOGIES** – Task-03 Internship Project
